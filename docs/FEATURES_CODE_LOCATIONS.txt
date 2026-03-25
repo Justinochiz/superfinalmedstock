@@ -1,0 +1,77 @@
+# Project Features and Code Locations (Modern Taglish)
+
+## MP1 Product/Service (20pts)
+- **Product/Service CRUD datatable** (8pts)
+  - Code: `app/Http/Controllers/ProductController.php`, `resources/views/products/index.blade.php`, `routes/web.php`
+- **Product/Service CRUDRestore datatable upload a single photo** (10pts)
+  - Code: `app/Http/Controllers/ProductController.php` (store/update), `resources/views/products/form.blade.php`
+- **Product/Service CRUDRestore datatable upload/view multiple photos** (15pts)
+  - Code: `app/Http/Controllers/ProductController.php` (multiple uploads), `resources/views/products/gallery.blade.php`
+- **Product/Service CRUDRestore datatable upload/view multiple photos, import products on excel worksheet** (20pts)
+  - Code: `app/Imports/ItemImport.php`, `app/Http/Controllers/ProductController.php` (import), `routes/web.php`
+
+## MP2 User CRUD (20pts)
+- **User Registration with upload photo** (5pts)
+  - Code: `app/Http/Controllers/Auth/RegisterController.php`, `resources/views/auth/register.blade.php`
+- **User update profile and upload photo** (5pts)
+  - Code: `app/Http/Controllers/UserController.php`, `resources/views/users/profile.blade.php`
+- **List users on a datatable** (5pts)
+  - Code: `app/DataTables/UsersDataTable.php`, `resources/views/users/index.blade.php`
+- **Admin can set status of user to active/inactive, update role** (5pts)
+  - Code: `app/Http/Controllers/UserController.php`, `resources/views/users/index.blade.php`
+
+## MP3 Authentication (20pts)
+- **Authentication, email verification after registration, only verified users can login, admin routes protected** (20pts)
+  - Code: `app/Http/Controllers/Auth/VerificationController.php`, `routes/web.php`, `app/Http/Middleware/IsAdmin.php`
+
+## MP4 Product Review CRUD (20pts)
+- **Customers can post review/rating on product/service** (8pts)
+  - Code: `app/Http/Controllers/ReviewController.php`, `resources/views/reviews/create.blade.php`
+- **Customers can post/update review/rating** (10pts)
+  - Code: `app/Http/Controllers/ReviewController.php`, `resources/views/reviews/edit.blade.php`
+- **List all reviews on datatable** (5pts)
+  - Code: `app/DataTables/ReviewDataTable.php`, `resources/views/reviews/index.blade.php`
+- **Admin can delete user reviews** (5pts)
+  - Code: `app/Http/Controllers/ReviewController.php`, `resources/views/reviews/index.blade.php`
+
+## MP5 Validation (15pts)
+- **Form validation add/edit product/service, user registration validation** (15pts)
+  - Code: `app/Http/Requests/ProductRequest.php`, `app/Http/Requests/RegisterRequest.php`
+
+## MP6 Filter (15pts)
+- **Apply filter when searching for service/product**
+- **Product/services filter by price** (10pts)
+- **Product/services filter by price and category/brand/type** (15pts)
+  - Code: `app/Http/Controllers/ProductController.php`, `resources/views/products/index.blade.php`
+
+## MP7 Charts (15pts)
+- **Charts yearly sales** (8pts)
+  - Code: `app/Charts/YearlySalesChart.php`, `resources/views/charts/yearly_sales.blade.php`
+- **Sales bar chart with date range (date picker)**
+- **Pie chart showing % of total sales per product** (15pts)
+  - Code: `app/Charts/ItemChart.php`, `resources/views/charts/pie_chart.blade.php`
+
+## MP8 Search (15pts)
+- **Search products on home page (no datatable search), LIKE query** (8pts)
+- **Search products on home page, model search** (10pts)
+- **Search products on home page, Laravel Scout with pagination** (15pts)
+  - Code: `app/Http/Controllers/HomeController.php`, `resources/views/home.blade.php`
+
+## Term Test Lab (30pts)
+- **Transaction, email after transaction completed** (10pts)
+- **Admin can update transaction status** (5pts)
+- **Send email after update** (5pts)
+- **Attach PDF receipt with customer/order details** (10pts)
+  - Code: `app/Http/Controllers/OrderController.php`, `app/Mail/SendOrderStatus.php`, `resources/views/emails/receipt.blade.php`
+
+## Quiz 4 User Interface Design (15pts)
+
+## U1 Database Design/Migration (20pts)
+- **Design at least 2nd normal form** (10pts)
+- **Create database using migration scripts** (5pts)
+- **Database seeding, seed all tables** (5pts)
+  - Code: `database/migrations/`, `database/seeders/`
+
+---
+
+*Note: Hanapin mo yung mga files na yan sa codebase kapag gusto mo makita yung implementation. Modern Taglish summary lang ito para mabilis mo mahanap kung saan nakalagay yung bawat feature.*
