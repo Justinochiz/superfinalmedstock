@@ -109,7 +109,7 @@ class ReviewController extends Controller
             ->join('customer', 'orderinfo.customer_id', '=', 'customer.customer_id')
             ->where('customer.user_id', $userId)
             ->where('service_orderline.service_id', $serviceId)
-            ->whereRaw('LOWER(orderinfo.status) = ?', ['delivered'])
+            ->whereIn(DB::raw('LOWER(orderinfo.status)'), ['delivered', 'successful'])
             ->exists();
     }
 }
